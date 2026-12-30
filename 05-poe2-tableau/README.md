@@ -21,7 +21,7 @@ Apify, JSON/CSV, SQL/Python (обработка), Tableau
 
 ## Как посмотреть 
 - Скриншоты дашборда: `01_Price_Chaos.png`, `02_Volume_Listings.png`, `03_Price_Change_7d.png`
-- Исходник книги: `source/POE2.twb` (требуется Tableau Desktop для открытия)
+- Исходник книги: `source/POE2.twb` (требуется Tableau Desktop для открытия) <https://drive.google.com/file/d/1z-iQ9DEKAf1YPzTaAy0Q-xvGswvbZoDi/view?usp=drive_link>
 - Описание ETL: `02_ETL_Description.md`
 
 
