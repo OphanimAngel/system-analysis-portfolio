@@ -28,7 +28,3 @@ Apify, JSON/CSV, SQL/Python (обработка), Tableau
 <img width="1280" height="337" alt="01_Price_Chaos" src="https://github.com/user-attachments/assets/944d1da1-cf62-4ae3-b8b3-6039807a35a8" />
 <img width="1280" height="352" alt="02_Volume_Listings" src="https://github.com/user-attachments/assets/e1ab51c0-8e14-4d23-ab3c-2535d295c007" />
 <img width="1280" height="353" alt="03_Price_Change_7d" src="https://github.com/user-attachments/assets/fc0e4137-38b3-42d1-83db-5ac0222541cc" />
-
-
-[02_ETL_Description.docx](https://github.com/user-attachments/files/37002514/02_ETL_Description.docx)
-
